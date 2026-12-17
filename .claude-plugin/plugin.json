@@ -1,0 +1,14 @@
+{
+  "name": "patentref",
+  "description": "US patent data from PatentRef: granted patents, claim trees, and expiry and maintenance-fee status through the PatentRef API, and moving code written for the PatentsView API by changing the host and the key. Free; the API needs a Free key.",
+  "version": "0.1.0",
+  "author": {
+    "name": "PatentRef",
+    "email": "hello@patentref.io",
+    "url": "https://patentref.io"
+  },
+  "homepage": "https://patentref.io/skills/",
+  "repository": "https://github.com/patentref/patentref-skills",
+  "license": "MIT",
+  "keywords": ["patents", "uspto", "patentsview", "patent-data", "claim-tree", "patent-status"]
+}

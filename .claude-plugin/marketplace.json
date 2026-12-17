@@ -1,0 +1,20 @@
+{
+  "name": "patentref-skills",
+  "owner": {
+    "name": "PatentRef",
+    "email": "hello@patentref.io",
+    "url": "https://patentref.io"
+  },
+  "metadata": {
+    "description": "Agent skills from PatentRef for US patent data.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "patentref",
+      "source": "./",
+      "description": "US patent data from PatentRef: granted patents, claim trees, and expiry and maintenance-fee status through the PatentRef API.",
+      "version": "0.1.0"
+    }
+  ]
+}
