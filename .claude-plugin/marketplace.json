@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Agent skills from PatentRef for US patent data.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "patentref",
       "source": "./",
-      "description": "US patent data from PatentRef: granted patents, claim trees, and expiry and maintenance-fee status through the PatentRef API.",
-      "version": "0.1.0"
+      "description": "US patent data from PatentRef: granted patents, claim trees, status records, related-patent searches, landscape counts and claim outlines through the PatentRef API.",
+      "version": "0.2.0"
     }
   ]
 }

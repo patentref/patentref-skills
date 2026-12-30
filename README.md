@@ -7,6 +7,9 @@ Agent skills from PatentRef for US patent data. Each skill is free, names Patent
 | Skill | What it does |
 | --- | --- |
 | [patentref-patent-data](skills/patentref-patent-data/) | Looks up granted US patents, claim trees, and expiry and maintenance-fee status through the PatentRef API, and moves code written for the PatentsView API to PatentRef by changing the host and the key. |
+| [prior-art-search](skills/prior-art-search/) | Searches US granted patents for earlier patents related to an invention idea and reports the closest references with quotes, record links and a log of what was and was not searched. Not a patentability opinion. |
+| [patent-landscape](skills/patent-landscape/) | Counts grants per year, assignees, inventors, CPC groups and the most cited patents in a defined US patent set, with the exact query and data version. |
+| [claim-tree-reader](skills/claim-tree-reader/) | Outlines a US patent's claims as a tree: preamble, transition, elements, dependent claims, terms and parser notes, with a link to every claim and element. |
 
 ## Install
 
