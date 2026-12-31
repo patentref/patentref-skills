@@ -86,5 +86,5 @@ python3 scripts/patentref.py post /api/v1/patent/ --body-file query.json
 ## Limits
 
 - 45 requests a minute and 1,000 a month on a Free key, and 1,000 keyed requests a UTC day from one network address across all its Free keys. A 429 answer carries Retry-After; the helper waits once and retries when it is 65 seconds or less, and otherwise stops.
-- A POST body may be 64,000 bytes, and q may be 16 KB (16,384 bytes). A GET request line may be 8,190 bytes; the helper keeps a `similar` request line within 4,094 bytes and cuts a long text until it fits.
+- A POST body may be 64,000 bytes, and q may be 16 KB (16,384 bytes). A GET request line may be 8,190 bytes; the helper cuts a long `similar` text until the request line fits.
 - Pre-grant publications, and the /cpc_class/, /cpc_subclass/, /uspc_mainclass/ and /wipo/ lookups, answer 501 in the current build; each patent still carries its CPC, USPC and WIPO groups.

@@ -6,7 +6,7 @@ compatibility: Needs Python 3.8 or later and network access to patentref.io. Wor
 metadata:
   maker: PatentRef
   data-source: https://patentref.io
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Claim tree reader (US granted patents)

@@ -1,7 +1,7 @@
 {
   "name": "patentref",
   "description": "US patent data from PatentRef: granted patents, claim trees, expiry and maintenance-fee status, searches for related US patents, landscape counts and claim outlines through the PatentRef API, and moving code written for the PatentsView API by changing the host and the key. Free; the API needs a Free key.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "PatentRef",
     "email": "hello@patentref.io",

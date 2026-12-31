@@ -9,7 +9,7 @@ A free key comes from https://patentref.io/api/v1/meta/signup/ (1,000 requests
 a month, 45 a minute). The build facts at /api/v1/meta/ need no key.
 
 Every request sends a User-Agent such as
-"patentref-skill/prior-art-search/0.1.0 (+https://github.com/patentref/patentref-skills)"
+"patentref-skill/prior-art-search/0.2.0 (+https://github.com/patentref/patentref-skills)"
 so the operator can count requests that come from skills and can reach the
 maintainers of a client that misbehaves. The skill name is the name of the
 folder that holds this scripts/ folder.
@@ -28,13 +28,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 DEFAULT_BASE = "https://patentref.io"
 SIGNUP_URL = "https://patentref.io/api/v1/meta/signup/"
 REPO_URL = "https://github.com/patentref/patentref-skills"
 RECORD_URL = "https://patentref.io/p/"
-# The web server in front of the API accepts a GET request line of up to 8,190 bytes; the helper keeps its own within 4,094. similar sends its text in the address.
-MAX_REQUEST_LINE = 4094
+# The web server in front of the API accepts a GET request line of up to 8,190 bytes. similar sends its text in the address.
+MAX_REQUEST_LINE = 8190
 
 # Campaign codes for the sign-up link. PatentRef counts new keys per code and per week and stores
 # nothing about the code with the account (see "source" in https://patentref.io/llms-full.txt).
@@ -562,7 +562,7 @@ def cmd_similar(args):
     while line_bytes(text) > MAX_REQUEST_LINE - 32 and len(text) > 200:
         text = text[:int(len(text) * 0.95)]
     if len(text) < cut:
-        sys.stderr.write("patentref: --text cut to %s characters so the request fits the helper's %s byte "
+        sys.stderr.write("patentref: --text cut to %s characters so the request fits the server's %s byte "
                          "request line\n" % (len(text), MAX_REQUEST_LINE))
         params[0] = ("text", text)
     data, _ = call("GET", "/api/v1/lapse/similar", params=params, skill=args.skill, dry_run=args.dry_run)

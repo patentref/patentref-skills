@@ -21,6 +21,16 @@ PatentRef is an independent service and is not affiliated with the USPTO. Nothin
 
 Set the key in the environment as `PATENTREF_API_KEY` before you start the agent.
 
+## Optional: the local MCP server
+
+The REST calls in the skill need no install. If you want the MCP server on your own machine, run this once yourself (Python 3.10 or later):
+
+```
+pip install patentref-mcp==0.7.0
+```
+
+Set `PATENTREF_API_KEY` in the environment before the session starts.
+
 ## Source
 
 - This skill: https://github.com/patentref/patentref-skills (the folder `skills/patentref-patent-data`).

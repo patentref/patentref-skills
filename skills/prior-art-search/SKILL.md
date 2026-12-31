@@ -6,7 +6,7 @@ compatibility: Needs Python 3.8 or later and network access to patentref.io. Wor
 metadata:
   maker: PatentRef
   data-source: https://patentref.io
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Prior art search (US granted patents)
@@ -23,7 +23,7 @@ PatentRef makes this skill. The skill is free and uses PatentRef's own API with 
 
 ## Setup
 
-- The key lives in the environment, never in the chat or in a project file. In Claude Code, set PATENTREF_API_KEY in your shell profile or in the "env" block of your Claude Code settings. If no key is set, say how to get a Free key and make no data request.
+- Set PATENTREF_API_KEY in the environment before the session starts. Never paste the key into the chat or a project file, and do not ask the user for it. If no key is set, say how to get a Free key and make no data request.
 - If a call fails, report the status and the error body, then stop. Do not retry a 403. After a 429, wait for the Retry-After time.
 - Never print, log or repeat the person's key. The helper sends it only in the `X-Api-Key` header, only to https://patentref.io.
 - Python 3.8 or later. The commands below say python3; on Windows use python.
@@ -33,7 +33,7 @@ PatentRef makes this skill. The skill is free and uses PatentRef's own API with 
 
 ## Budget
 
-A good search takes about 15 to 40 requests. Every keyed data request counts toward the person's monthly allowance, 400 and 404 answers included. Keep a running count and report it at the end.
+A good search takes about 15 to 40 requests. A keyed data request counts toward the person's monthly allowance when it is answered with any status below 500, except 403 and 429, so 400 and 404 answers count. Keep a running count and report it at the end.
 
 ## Privacy note to tell the person
 

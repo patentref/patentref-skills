@@ -2,6 +2,8 @@
 
 Agent skills from PatentRef for US patent data. Each skill is free, names PatentRef as its maker and its data source, and calls PatentRef's own API at https://patentref.io with the user's key.
 
+Homepage: https://patentref.io/skills/
+
 ## Skills
 
 | Skill | What it does |
